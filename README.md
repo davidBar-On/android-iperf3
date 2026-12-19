@@ -30,6 +30,7 @@ For more informatiion, see [https://github.com/esnet/iperf](https://github.com/e
 | `3.20`          | 2025-11-15 | [Source Code](https://downloads.es.net/pub/iperf/iperf-3.20.tar.gz)  |
 | `3.21`          | 2026-04-10 | [Source Code](https://downloads.es.net/pub/iperf/iperf-3.21.tar.gz)  |
 | `3.22`          | 2026-09-30 | [Source Code](https://downloads.es.net/pub/iperf/iperf-3.22.tar.gz)  |
+| `3.22.2`        | 2026-12-19 | [Source Code](https://downloads.es.net/pub/iperf/iperf-3.22.2.tar.gz)  |
 
 ### Download
 
